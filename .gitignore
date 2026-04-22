@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Dependency folders (common)
+node_modules/
+venv/
+.venv/
+
+# Build outputs (common)
+dist/
+build/
+coverage/
